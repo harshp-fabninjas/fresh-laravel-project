@@ -13,7 +13,7 @@ jobs:
                 username: ubuntu
                 key: ${{ secrets.AWS_SSH }}
                 script: |
-                    cd /home/ubuntu/Intro-to-docker
+                    cd /home/ubuntu/fresh-laravel-project
                     git fetch origin
                     git reset --hard origin/main
                     docker compose up -d --build
